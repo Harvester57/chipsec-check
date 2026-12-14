@@ -46,7 +46,7 @@ jobs:
           path: /tmp/*.iso
           
       - name: Create release
-        uses: step-security/action-gh-release@d45511d7589f080cf54961ff056b9705a74fd160 # v2.5.0
+        uses: step-security/action-gh-release@0d477afe18289937f4ac480efd014aac0c3fadb8 # v3.0.5
         env:
           GITHUB_TOKEN: ${{ secrets.GH_TOKEN }}
         with:
